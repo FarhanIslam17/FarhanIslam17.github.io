@@ -12906,7 +12906,7 @@ float aa=max(fw,.004);float line=smoothstep(.5-.045-aa,.5,max(g.x,g.y));col+=vec
             /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("span", { className: "resume-hint", children: "PDF \xB7 ONE PAGE \xB7 OPENS IN A NEW TAB" })
           ] }),
           active === 6 && /* @__PURE__ */ (0, import_jsx_runtime21.jsxs)("div", { className: "end-actions", children: [
-            /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("a", { href: "mailto:farhanislam.eng@gmail.com", children: "Email Farhan \u2197" }),
+            /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("a", { href: "mailto:islam.farhan2014@gmail.com", children: "Email Farhan \u2197" }),
             /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("a", { href: "https://linkedin.com/in/farhanislam-eng", target: "_blank", rel: "noopener noreferrer", children: "LinkedIn \u2197" }),
             /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("a", { href: "https://github.com/FarhanIslam17", target: "_blank", rel: "noopener noreferrer", children: "GitHub \u2197" }),
             /* @__PURE__ */ (0, import_jsx_runtime21.jsx)("button", { onClick: openResume, children: "Resume \u2197" })
